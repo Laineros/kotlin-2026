@@ -3,7 +3,7 @@ ktor:
     port: 8080
   application:
     modules:
-      - com.vasilevyuv.application.ApplicationKt.module
+      - com.levchenkolm.application.ApplicationKt.module
 
 database:
   url: "$DATABASE_URL:jdbc:postgresql://localhost:55432/kotlin_tasks"
